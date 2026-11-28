@@ -23,7 +23,7 @@
 
 ## Recent GitHub activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/cutfac/cutfac/pull/2) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
+1. 🚀 Published release [Cutfac 0.4.17](https://github.com/cutfac/cutfac/releases/tag/v0.4.17) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
 <!--END_SECTION:activity-->
 
 ## Tech lens
