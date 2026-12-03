@@ -23,7 +23,7 @@
 
 ## Recent GitHub activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/cutfac/cutfac/pull/3) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
+1. 🎉 Merged PR [#5](https://github.com/wyverselabs/shotomatic-cli/pull/5) in [wyverselabs/shotomatic-cli](https://github.com/wyverselabs/shotomatic-cli)
 <!--END_SECTION:activity-->
 
 ## Tech lens
