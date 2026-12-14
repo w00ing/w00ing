@@ -23,7 +23,7 @@
 
 ## Recent GitHub activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/wyverselabs/shotomatic-cli/pull/5) in [wyverselabs/shotomatic-cli](https://github.com/wyverselabs/shotomatic-cli)
+1. 🎉 Merged PR [#27](https://github.com/w00ing/airbnb-clone/pull/27) in [w00ing/airbnb-clone](https://github.com/w00ing/airbnb-clone)
 <!--END_SECTION:activity-->
 
 ## Tech lens
