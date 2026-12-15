@@ -23,7 +23,7 @@
 
 ## Recent GitHub activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#27](https://github.com/w00ing/airbnb-clone/pull/27) in [w00ing/airbnb-clone](https://github.com/w00ing/airbnb-clone)
+1. 🚀 Published release [Cutfac 0.4.18](https://github.com/cutfac/cutfac/releases/tag/v0.4.18) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
 <!--END_SECTION:activity-->
 
 ## Tech lens
