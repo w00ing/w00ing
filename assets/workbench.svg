@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 144" width="960" height="144" role="img">
+  <title>Video editing, visual testing, chess and piano</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="0.9" fill="#363c46"/>
+    </pattern>
+    <pattern id="squares" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path fill="#2d4844" d="M0 0h28v28H0zM28 28h28v28H28z"/>
+    </pattern>
+    <g id="octave">
+      <path d="M0 0v82M16 0v82M32 0v82M48 0v82M64 0v82M80 0v82M96 0v82" stroke="#181d25" stroke-width="2"/>
+      <path d="M16 0v49M32 0v49M64 0v49M80 0v49M96 0v49" stroke="#161920" stroke-width="10"/>
+    </g>
+    <path id="corner" d="M0 12V0h12" fill="none" stroke="#9ecbff" stroke-width="3" stroke-linecap="round"/>
+  </defs>
+
+  <rect width="960" height="144" rx="14" fill="#15191f"/>
+  <rect width="960" height="144" rx="14" fill="url(#dots)"/>
+  <path stroke="#383e48" d="M240 22v100M480 22v100M720 22v100"/>
+
+  <g transform="translate(30 29)">
+    <path stroke="#727981" stroke-width="5" stroke-dasharray="1.5 8.5" d="M0 4h181"/>
+    <rect y="16" width="48" height="41" rx="5" fill="#634d32"/>
+    <rect x="52" y="16" width="90" height="41" rx="5" fill="#f7c564"/>
+    <rect x="146" y="16" width="34" height="41" rx="5" fill="#634d32"/>
+    <path fill="#332a1b" d="M91 28v18l15-9z"/>
+    <rect y="62" width="180" height="24" rx="4" fill="#37342f"/>
+    <path stroke="#f7c564" stroke-linecap="round" stroke-width="2" d="M8 73v2m5-4v6m5-8v10m5-8v6m5-5v4m5-4v4m5-8v12m5-14v16m5-12v8m5-6v4m5-6v8m5-9v10m5-7v4m5-3v2m5-3v4m5-7v10m5-13v16m5-12v8m5-6v4m5-5v6m5-9v12m5-10v8m5-5v2m5-4v6m5-5v4m5-7v10m5-11v12m5-8v4m5-4v4m5-7v10m5-12v14m5-11v8m5-5v2"/>
+    <path stroke="#fff7e5" stroke-width="2" d="M73 1v91"/>
+    <path fill="#fff7e5" d="M67-3h12v8l-6 6-6-6z"/>
+  </g>
+
+  <g transform="translate(281 27)">
+    <rect width="158" height="90" rx="7" fill="#202a36" stroke="#52647a" stroke-width="1.5"/>
+    <path stroke="#52647a" d="M0 17h158"/>
+    <path stroke="#92a6c2" stroke-width="4" stroke-dasharray="0 7" stroke-linecap="round" d="M10 9h15"/>
+    <path stroke="#52647a" stroke-width="4" stroke-linecap="round" d="M13 32h31M13 42h21M13 52h27M13 62h18"/>
+    <rect x="61" y="30" width="81" height="46" rx="3" fill="#304965"/>
+    <circle cx="121" cy="43" r="6" fill="#aecee9"/>
+    <path d="M61 68l25-26 21 22 11-10 24 18v4H61z" fill="#719dd1"/>
+    <use xlink:href="#corner" transform="translate(55 24)"/>
+    <use xlink:href="#corner" transform="translate(148 24) rotate(90)"/>
+    <use xlink:href="#corner" transform="translate(148 82) rotate(180)"/>
+    <use xlink:href="#corner" transform="translate(55 82) rotate(270)"/>
+    <path d="M128 60l22 13-10 2-5 10z" fill="#f5f9ff" stroke="#15191f" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(516 16)">
+    <rect width="168" height="112" rx="6" fill="#203632"/>
+    <rect width="168" height="112" rx="6" fill="url(#squares)"/>
+    <path fill="#9be1be" d="M28 0h28v28H28zM112 84h28v28h-28z" opacity=".36"/>
+    <path fill="#d3f4dd" stroke="#142724" stroke-width="3" stroke-linejoin="round" d="M54 87c1-17 23-21 27-40L62 61l-11-9 17-24 6-11 8 8c29 2 33 32 30 62z"/>
+    <path fill="none" stroke="#203632" stroke-width="3" stroke-linecap="round" d="M89 33q19 11 14 44M58 51l2-2"/>
+    <circle cx="75" cy="36" r="2.5" fill="#203632"/>
+    <rect x="49" y="85" width="68" height="10" rx="3" fill="#d3f4dd" stroke="#142724" stroke-width="3"/>
+    <circle cx="126" cy="14" r="4" fill="#9be1be"/>
+    <circle cx="42" cy="98" r="4" fill="#9be1be"/>
+  </g>
+
+  <g transform="translate(742 31) scale(.875 1)">
+    <rect x="-5" y="-5" width="234" height="92" rx="7" fill="#444150"/>
+    <rect width="224" height="82" rx="3" fill="#e6e4ef"/>
+    <path stroke="#bb9af4" stroke-width="15" d="M8 0v82M40 0v82M72 0v82M104 0v82"/>
+    <use xlink:href="#octave"/>
+    <use xlink:href="#octave" x="112"/>
+    <path stroke="#664f92" stroke-width="5" stroke-linecap="round" d="M8 69h.1M40 69h.1M72 69h.1M104 69h.1"/>
+  </g>
+</svg>

@@ -1,48 +1,32 @@
-<h1 align="center">Wooyeong Kim</h1>
-<p align="center">Building practical developer tools, AI workflows, and product experiments.</p>
+# Wooyeong Kim
 
-<p align="center">
-  <a href="https://github.com/w00ing?tab=followers"><img src="https://img.shields.io/github/followers/w00ing?style=for-the-badge&label=Followers" alt="Followers"/></a>
-  <a href="https://github.com/w00ing?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-70+-0A66C2?style=for-the-badge" alt="Public Repos"/></a>
-  <a href="https://github.com/monymonydev"><img src="https://img.shields.io/badge/Org-monymonydev-24292F?style=for-the-badge" alt="Organization"/></a>
-</p>
+At [Wyverse Labs](https://wyverselabs.com/), I build tools for coding agents and apps for video editors, chess players, and musicians.
 
-## What I am focused on
-- AI agent workflows and MCP-based automation
-- Developer productivity tooling (CLI, tmux, editor workflows)
-- Product experiments that ship fast and iterate with user feedback
+![A video timeline, a window under inspection, a chess knight, and a piano chord](assets/workbench.svg)
 
-## Impact snapshot
-| Project | What I built | Signal |
-| --- | --- | --- |
-| [seer-skill](https://github.com/w00ing/seer-skill) | Visual feedback capture flow for running macOS apps | 61 stars |
-| [chat-baker](https://github.com/w00ing/chat-baker) | Turn any website into a personal chatbot | 33 stars |
-| [claude-code-lsp](https://github.com/w00ing/claude-code-lsp) | LSP bridge for coding workflows | Active maintenance |
-| [tmux-ops-skill](https://github.com/w00ing/tmux-ops-skill) | Operational skillset for tmux-based execution | Recent updates |
-| [agent-works](https://github.com/w00ing/agent-works) | Agent collaboration and workflow patterns | Ongoing R&D |
+## Open source
 
-## Recent GitHub activity
+**[Cutfac](https://github.com/cutfac/cutfac)** · [Mac app](https://cutfac.com/) · [Releases](https://github.com/cutfac/cutfac/releases)<br>A Mac video editor for Codex, Claude Code, and OpenCode. Point to a caption, ask for a shorter version, and compare the two cuts side by side.
+
+**[Seer](https://github.com/w00ing/seer-skill)** · [Try it](https://github.com/w00ing/seer-skill#try-it)<br>After a coding agent changes a macOS app, Seer captures the window and compares it with a screenshot you approved. The agent gets a verdict and a visual diff.
+
+**[Shotomatic CLI](https://github.com/wyverselabs/shotomatic-cli)** · [Desktop app](https://www.shotomatic.com/)<br>An MCP bridge that lets Codex and Claude Code automate screenshots through the Shotomatic desktop app on Mac and Windows.
+
+**[Pinpoint](https://github.com/w00ing/pinpoint)**<br>Click an element in a React or Electron app to give your agent the component name, source file, and line number.
+
+## More apps
+
+- **[Chessmate](https://www.trychessmate.com/)** — Practice chess openings move by move and solve puzzles from real games.
+- **[Moonchord](https://moonchord.app/)** — Hear your chord progression with jazz piano voicings and follow along on the keys.
+- **[Promptlight](https://promptlight.app/)** — Keep prompts in local Markdown files and find them with a keyboard shortcut.
+
+[More from Wyverse Labs](https://wyverselabs.com/) · [X](https://x.com/wooing0306) · [LinkedIn](https://www.linkedin.com/in/wooing/)
+
+<details>
+<summary>Recent GitHub activity</summary>
+
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Cutfac 0.4.19](https://github.com/cutfac/cutfac/releases/tag/v0.4.19) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
+1. 🚀 Published release [Cutfac 0.4.21](https://github.com/cutfac/cutfac/releases/tag/v0.4.21) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
 <!--END_SECTION:activity-->
 
-## Tech lens
-- Languages: TypeScript, Python, JavaScript
-- Stack: React, React Native, Node.js, automation tooling
-- Interests: agentic UX, developer tooling, applied AI systems
-
-## GitHub stats
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=w00ing&show_icons=true&rank_icon=github&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=w00ing&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-<p>
-  <img src="https://streak-stats.demolab.com?user=w00ing&hide_border=true" alt="GitHub streak" />
-</p>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=w00ing&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
-## Connect
-- GitHub: [@w00ing](https://github.com/w00ing)
-- Organization work: [monymonydev](https://github.com/monymonydev)
+</details>
