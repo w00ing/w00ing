@@ -21,12 +21,3 @@ At [Wyverse Labs](https://wyverselabs.com/), I build tools for coding agents and
 - **[Promptlight](https://promptlight.app/)** — Keep prompts in local Markdown files and find them with a keyboard shortcut.
 
 [More from Wyverse Labs](https://wyverselabs.com/) · [X](https://x.com/wooing0306) · [LinkedIn](https://www.linkedin.com/in/wooing/)
-
-<details>
-<summary>Recent GitHub activity</summary>
-
-<!--START_SECTION:activity-->
-1. 🚀 Published release [Cutfac 0.4.21](https://github.com/cutfac/cutfac/releases/tag/v0.4.21) in [cutfac/cutfac](https://github.com/cutfac/cutfac)
-<!--END_SECTION:activity-->
-
-</details>
