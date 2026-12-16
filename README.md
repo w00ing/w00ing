@@ -1,23 +1,21 @@
-# Wooyeong Kim
-
 At [Wyverse Labs](https://wyverselabs.com/), I build tools for coding agents and apps for video editors, chess players, and musicians.
 
 ![A video timeline, a window under inspection, a chess knight, and a piano chord](assets/workbench.svg)
 
 ## Open source
 
-**[Cutfac](https://github.com/cutfac/cutfac)** · [Mac app](https://cutfac.com/) · [Releases](https://github.com/cutfac/cutfac/releases)<br>A Mac video editor for Codex, Claude Code, and OpenCode. Point to a caption, ask for a shorter version, and compare the two cuts side by side.
+**[Cutfac](https://github.com/cutfac/cutfac)** · [Mac app](https://cutfac.com/) · [Releases](https://github.com/cutfac/cutfac/releases)<br>An open-source video editor for Mac with a built-in MCP server. Point to a caption, ask Codex, Claude Code, or OpenCode to shorten it, and compare the two cuts side by side.
 
-**[Seer](https://github.com/w00ing/seer-skill)** · [Try it](https://github.com/w00ing/seer-skill#try-it)<br>After a coding agent changes a macOS app, Seer captures the window and compares it with a screenshot you approved. The agent gets a verdict and a visual diff.
+**[Seer](https://github.com/w00ing/seer-skill)** · [Try it](https://github.com/w00ing/seer-skill#try-it)<br>A macOS CLI with an optional MCP server. Coding agents can compare an app window with an approved screenshot and see exactly which pixels changed.
 
-**[Shotomatic CLI](https://github.com/wyverselabs/shotomatic-cli)** · [Desktop app](https://www.shotomatic.com/)<br>An MCP bridge that lets Codex and Claude Code automate screenshots through the Shotomatic desktop app on Mac and Windows.
+**[Shotomatic CLI](https://github.com/wyverselabs/shotomatic-cli)** · [Desktop app](https://www.shotomatic.com/)<br>An open-source MCP bridge for the Shotomatic desktop app. Use Codex or Claude Code to automate screenshots on Mac and Windows.
 
 **[Pinpoint](https://github.com/w00ing/pinpoint)**<br>Click an element in a React or Electron app to give your agent the component name, source file, and line number.
 
 ## More apps
 
-- **[Chessmate](https://www.trychessmate.com/)** — Practice chess openings move by move and solve puzzles from real games.
-- **[Moonchord](https://moonchord.app/)** — Hear your chord progression with jazz piano voicings and follow along on the keys.
-- **[Promptlight](https://promptlight.app/)** — Keep prompts in local Markdown files and find them with a keyboard shortcut.
+- **[Chessmate](https://www.trychessmate.com/)** (Web, iOS, Android) — Practice openings and solve puzzles from real games.
+- **[Moonchord](https://moonchord.app/)** (Web) — Hear your chords with jazz piano voicings and follow along on the keys.
+- **[Promptlight](https://promptlight.app/)** (macOS) — Save prompts as local Markdown files and find them with a shortcut.
 
-[More from Wyverse Labs](https://wyverselabs.com/) · [X](https://x.com/wooing0306) · [LinkedIn](https://www.linkedin.com/in/wooing/)
+[More from Wyverse Labs](https://wyverselabs.com/)
